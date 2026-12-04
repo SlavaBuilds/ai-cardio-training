@@ -90,7 +90,6 @@ This public repository is dedicated to equipment compatibility testing, bug repo
 [![Watch the live demonstration](https://img.youtube.com/vi/Y9BxErKzzew/hqdefault.jpg)](https://youtube.com/shorts/Y9BxErKzzew)
 
 Watch the app connect to a Tunturi C55 and display real-time workout data.
-
 ---
 
 **Your training. Your AI.**
