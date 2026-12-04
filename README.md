@@ -46,6 +46,7 @@ So I decided to build my own app.
 - Free training and structured workout programs
 - Detailed AI-compatible workout reports
 - Import of personalized AI-generated training plans
+- Export workouts as FIT files.
 - Workout history stored locally on your device
 - English and Russian interfaces
 
