@@ -15,7 +15,7 @@ Free to test. No accounts. No API keys. No subscriptions.
 ## Screenshots
 
 <p align="center">
-  <img src="workout-increase.png" width="23%">
+  <img src="workout-increse.png" width="23%">
   <img src="workout-decrease.png" width="23%">
   <img src="rowing.png" width="23%">
   <img src="workout-start.png" width="23%">
