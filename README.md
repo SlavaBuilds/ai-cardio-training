@@ -12,29 +12,42 @@
 
 Free to test. No accounts. No API keys. No subscriptions.
 
+## Screenshots
+
+<p align="center">
+  <img src="workout-increase.png" width="23%">
+  <img src="workout-decrease.png" width="23%">
+  <img src="rowing.png" width="23%">
+  <img src="workout-start.png" width="23%">
+</p>
+
+## See it in action
+
+[![Watch the live demonstration](https://img.youtube.com/vi/Y9BxErKzzew/hqdefault.jpg)](https://youtube.com/shorts/Y9BxErKzzew)
+
+[Watch on YouTube](https://youtube.com/shorts/Y9BxErKzzew)
+
+Real Bluetooth connection and live workout data on a Tunturi C55.
+
 ## Why I built this
 
 I bought an elliptical for home workouts and quickly realized that having access to heart rate, cadence, speed and power wasn't enough.
 
-Was I training effectively? Should I increase resistance? Was I getting the most out of my workout?
+Was I going too fast? Too slow? Should I increase resistance? Was I getting the most out of my workout?
 
-I decided to build a solution that helps answer these questions.
+So I decided to build my own app.
 
 ## Features
 
 - Bluetooth FTMS connectivity
-- Real-time workout telemetry
+- Real-time workout data
 - Live cadence and resistance guidance
 - Heart rate and cadence target zones
 - Free training and structured workout programs
 - Detailed AI-compatible workout reports
 - Import of personalized AI-generated training plans
-- Local workout history (your data never leaves your device)
+- Workout history stored locally on your device
 - English and Russian interfaces
-
-## Screenshots
-
-<!-- Добавь сюда 1–2 скриншота экрана тренировки, например: ![Workout screen](screenshots/main.png) -->
 
 ## Your AI. Your choice.
 
@@ -51,15 +64,16 @@ No lock-in to a specific AI provider.
 | Manufacturer | Model | Type | Status |
 |---|---|---|---|
 | Tunturi | C55 | Elliptical | Tested |
-| First Degree Fitness | Apollo Pro XL | Rowing machine | Tested |
-| Other manufacturers | Various | Exercise bikes | Testing needed |
-| Other manufacturers | Various | Smart trainers | Testing needed |
-| Other manufacturers | Various | Treadmills | Testing needed |
+| First Degree Fitness | Apollo | Rowing machine | Tested |
+| Various | Various | Exercise bikes | Testing needed |
+| Various | Various | Smart trainers | Testing needed |
+| Various | Various | Treadmills | Testing needed |
+| Various | Various | Other FTMS equipment | Testing needed |
 
 ## How to connect
 
 1. On Android or PC, use Chrome or Edge.
-2. On iPhone or iPad, use the free **Bluefy** browser (Safari does not support Web Bluetooth).
+2. On iPhone or iPad, use the free Bluefy browser (Safari does not support Web Bluetooth).
 3. Open the app using the link above.
 4. Turn on your equipment and enable Bluetooth.
 5. Tap **Connect equipment** and select your machine.
@@ -69,7 +83,9 @@ You can train freely or load a workout program.
 
 ## Help improve compatibility
 
-I'm looking for testers with Bluetooth-enabled cardio equipment. **[Open an Issue](../../issues)** and share:
+I'm looking for testers with Bluetooth-enabled cardio equipment.
+
+**[Open a GitHub Issue](https://github.com/SlavaBuilds/ai-cardio-training/issues/new)** and share:
 
 - Manufacturer and model
 - Connection results
@@ -79,17 +95,16 @@ I'm looking for testers with Bluetooth-enabled cardio equipment. **[Open an Issu
 
 If your machine doesn't connect or behaves unexpectedly, go to **Settings → Compatibility check** in the app and attach the diagnostic report to your issue.
 
+Please review diagnostic reports before sharing them publicly.
+
 ## Development status
 
-This is an early Public Alpha. Compatibility with every Bluetooth fitness machine is not guaranteed.
+This is an early Public Alpha.
+
+Compatibility with every Bluetooth fitness machine is not guaranteed.
 
 This public repository is dedicated to equipment compatibility testing, bug reports and community feedback.
 
-## See it in action
-
-[![Watch the live demonstration](https://img.youtube.com/vi/Y9BxErKzzew/hqdefault.jpg)](https://youtube.com/shorts/Y9BxErKzzew)
-
-Watch the app connect to a Tunturi C55 and display real-time workout data.
 ---
 
 **Your training. Your AI.**
