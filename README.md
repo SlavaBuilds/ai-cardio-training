@@ -79,7 +79,7 @@ No lock-in to a specific AI provider.
 5. Tap **Connect equipment** and select your machine.
 6. Start moving. If the app displays a **Start workout** button, tap it first.
 
-You can train freely or load a workout program.
+You can train freely or load a workout program
 
 ## Help improve compatibility
 
